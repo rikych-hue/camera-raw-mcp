@@ -60,3 +60,7 @@ claude mcp add camera-raw --scope user -- python C:/ruta/camera-raw-mcp/server.p
 
 - No edites una foto abierta en la ventana de Camera Raw: al cerrarla se sobrescribe el cambio.
 - El criterio de edición está en `GUIA`, al final de `server.py`. Cámbialo por el tuyo.
+
+## Créditos
+
+Photoshop y Camera Raw son de Adobe; Claude es de Anthropic. Proyecto independiente. **Detalles en [CREDITOS.md](CREDITOS.md).**

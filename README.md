@@ -64,3 +64,7 @@ claude mcp add camera-raw --scope user -- python C:/ruta/camera-raw-mcp/server.p
 ## Créditos
 
 Photoshop y Camera Raw son de Adobe; Claude es de Anthropic. Proyecto independiente. **Detalles en [CREDITOS.md](CREDITOS.md).**
+
+## Licencia
+
+Lo propio de este proyecto se comparte con licencia [MIT](LICENSE), de Rpower: puedes usarlo, cambiarlo y compartirlo conservando el aviso de autoría. Las piezas de otras personas conservan su propia licencia: ver [CREDITOS.md](CREDITOS.md).

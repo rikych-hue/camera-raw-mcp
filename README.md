@@ -1,8 +1,35 @@
-# Camera Raw MCP
+<div align="center">
 
-Servidor MCP para que Claude edite fotos RAW con **Adobe Camera Raw** y las revele con **Photoshop**. Un solo archivo de Python, sin dependencias.
+# 📷 CAMERA RAW MCP
 
-Los ajustes se escriben en el `.xmp` que acompaña a cada foto. **El RAW no se modifica** y antes de cada cambio se guarda un respaldo en `_respaldo_xmp`.
+## Edita tus fotos RAW platicando
+
+![Ejemplo de conversación](docs/portada.png)
+
+**Le dices a Claude qué quieres, él mueve los controles de Camera Raw, mira cómo quedó y corrige.**
+
+</div>
+
+---
+
+## ¿Qué hace?
+
+Conecta a Claude con **Adobe Camera Raw** y **Photoshop**. Ajusta exposición, luces, sombras, color y nitidez, revela la foto para revisarla y la exporta.
+
+**Tu RAW nunca se modifica:** los ajustes van en el `.xmp` y antes de cada cambio se guarda un respaldo.
+
+## ¿Por qué es divertido?
+
+Porque hablas como fotógrafo, no como programador: *"levanta la cara sin quemar el vestido"*. Y puede estudiar una carpeta que ya editaste para aprender **tu** estilo.
+
+## ¿Y para qué sirve?
+
+- Avanzar rápido en bodas y eventos con muchas fotos.
+- Mantener el mismo estilo en toda la entrega.
+- Detectar zonas reventadas antes de entregar.
+- Deshacer: cada cambio se puede regresar.
+
+Es un solo archivo de Python, sin dependencias.
 
 ## Requisitos
 

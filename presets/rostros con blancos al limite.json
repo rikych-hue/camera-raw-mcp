@@ -1,0 +1,10 @@
+{
+ "descripcion": "Blancos casi reventados: ilumina la piel con luminancia naranja. Tomada de DSC_3914; bajar la luminancia si la piel queda lavada",
+ "ajustes": {
+  "contraste": 6,
+  "altas_luces": -100,
+  "sombras": 52,
+  "negros": -36,
+  "luminancia_naranja": 54
+ }
+}

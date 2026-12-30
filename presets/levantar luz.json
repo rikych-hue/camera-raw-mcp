@@ -1,0 +1,9 @@
+{
+ "descripcion": "Foto algo oscura: 8 fotos de la boda",
+ "ajustes": {
+  "exposicion": 0.5,
+  "altas_luces": -36,
+  "sombras": 56,
+  "negros": -18
+ }
+}
